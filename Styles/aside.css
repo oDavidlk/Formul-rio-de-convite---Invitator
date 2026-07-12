@@ -13,4 +13,6 @@ aside {
     background-color: var(--shape-body);
     background-position: center;
     background-image: url(..//Assets/Imagens/fundo.avif);
+    border-radius: 0.5rem;
+
 }

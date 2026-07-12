@@ -24,7 +24,49 @@
         </aside>
         <main>
             <h1>Crie seu convite</h1>
-            <form></form>
+            <form>
+                <fieldset class="about-event">
+                    <div class="titulo">
+                        <img src="Assets/Icon/calendar.svg" alt="icone de calendario">
+                        <h2>Sobre o evento</h2>
+                    </div>
+                    <div class="input-wrapper">
+                        <label for="nome-do-evento">Título</label>
+                        <input type="text" name="nome-do-evento" id="nome-do-evento" placeholder="nome do evento">
+                    </div>
+
+                    <div class="flex">
+                        <div class="input-wrapper">
+                            <label for="inicio">Início</label>
+                            input
+                            <input type="datetime-local">
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="fim">Fim</label>
+                            <input type="datetime-local">
+                        </div>
+                    </div>
+
+                    <div class="radio-wrapper">
+                        <legend>Tipo</legend>
+                        <div class="radio-inner">
+
+                            <label for="radio">Presencial</label>
+                            <input type="radio" id="presencial" name="presencial" value="presencial">
+                        </div>
+                        <div class="radio-inner">
+                            <label for="radio">Online</label>
+                            <input type="radio" id="online" name="online" value="online">
+                        </div>
+                    </div>
+                    <div class="input-wrapper">
+                        <label>Descrição</label>
+                        <textarea name="description" id="description" placeholder="Escreva sobre os detalhes do evento"></textarea>
+                    </div>
+                </fieldset>
+
+            </form>
         </main>
     </div>
 </body>
