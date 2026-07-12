@@ -1,0 +1,4 @@
+.aside-container> header > h1 {
+    font: var(--logo-text);
+}
+
