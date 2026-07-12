@@ -1,4 +1,16 @@
 .aside-container> header > h1 {
     font: var(--logo-text);
+    color: var(--text-color-primary);
 }
 
+.aside-container> header > p {
+    font: var(--text);
+    color: var(--text-color-primary);
+}
+
+aside {
+    padding: 2rem;
+    background-color: var(--shape-body);
+    background-position: center;
+    background-image: url(..//Assets/Imagens/fundo.avif);
+}
