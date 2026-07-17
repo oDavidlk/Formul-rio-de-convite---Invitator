@@ -32,3 +32,12 @@
 
     --danger: #FF5959;
 }
+
+h2 {
+    font-family: var(--font-family);
+    color: var(--text-color-primary);
+}
+
+label {
+ font-family: var(--font-family);
+}

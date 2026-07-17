@@ -4,4 +4,5 @@ body > .app {
     height: 100vh;
     overflow: hidden;
     background-color: var(--shape-body);
+    
 }

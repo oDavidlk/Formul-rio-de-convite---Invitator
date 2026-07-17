@@ -1,0 +1,92 @@
+fieldset {
+    border: none;
+}
+
+input {
+    appearance: none;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 2px solid transparent;
+    outline: 1px solid var(--input-stroke);
+    padding: 0.8125rem 1rem;
+    font: var(--font-family);
+    background-color: var(--input-base);
+}
+input::placeholder, input, textarea::placeholder {
+    color: var(--input-placeholder);
+}
+textarea {
+    appearance: none;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 2px solid transparent;
+    outline: 1px solid var(--input-stroke);
+    padding: 0.8125rem 1rem;
+    font: var(--font-family);
+    height: 136px;
+    resize: none;
+    background-color: var(--input-base);
+}
+
+label {
+    color: var(--text-color-secondary);
+    padding-block: 12px;
+}
+
+.radio-inner {
+    display: flex;
+    align-items: center;
+    background-color: var(--input-base);
+    border: 1px solid var(--input-stroke);
+    border-radius: 0.5rem;
+    height: 48px;
+    width: 272px;
+    padding-inline: 4px;
+    justify-content: space-around;
+    cursor: pointer;
+}
+
+.radio-inner input {
+    display: none;
+    
+    
+}
+
+.radio-inner label {
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    width: 130px;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.radio-inner img {
+    height: 1rem;
+    width: 1rem;
+    
+}
+
+.radio-inner input:checked + label{
+    background-color: var(--shape-button);
+    border-radius: 0.5rem;
+}
+.radio-inner svg {
+    pointer-events: none;
+}
+
+.radio-inner > .presencial input:checked + label svg path{
+    fill: var(--brand-light);
+}
+
+.radio-inner > .online input:checked + label svg path{
+    fill: var(--brand-light);
+}
+.input-inner {
+    width: 100%;
+}
+.localidade {
+    display: flex;
+    gap: 1rem;
+  
+}
