@@ -14,5 +14,6 @@ aside {
     background-position: center;
     background-image: url(..//Assets/Imagens/fundo.avif);
     border-radius: 0.5rem;
-
+    overflow: hidden;
+    height: 100vh;
 }

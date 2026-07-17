@@ -2,7 +2,13 @@ body > .app {
     display: grid;
     grid-template-columns: 30% 70%;
     height: 100vh;
-    overflow: hidden;
+    overflow-x: hidden;
     background-color: var(--shape-body);
     
+}
+
+main {
+    padding-inline: 8.125rem;
+    overflow-y: auto;
+    max-height: 100vh;
 }

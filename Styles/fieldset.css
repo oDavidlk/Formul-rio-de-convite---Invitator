@@ -82,11 +82,9 @@ label {
 .radio-inner > .online input:checked + label svg path{
     fill: var(--brand-light);
 }
-.input-inner {
+.input-inner { 
     width: 100%;
 }
 .localidade {
-    display: flex;
-    gap: 1rem;
-  
+display: flex;
 }

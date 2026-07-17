@@ -41,3 +41,9 @@ h2 {
 label {
  font-family: var(--font-family);
 }
+
+p {
+    font-family: var(--font-family);
+    color: var(--text-color-secondary);
+    padding-bottom: 1rem;
+}
