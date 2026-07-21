@@ -6,3 +6,24 @@ main > h1 {
     font: var(--text-lg);
     color: var(--text-color-primary);
 }
+
+main .about-event > .titulo {
+    display: flex;
+    align-items: center;
+    padding-block: 40px 24px;
+}
+
+.titulo img {
+    height: 24px;
+    width: 24px;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1rem;
+}
+
+.flex > .input-wrapper {
+    width: 300px;
+}

@@ -17,9 +17,9 @@
     --text-color-primary: #F9F9F9;
     --text-color-secondary: #C8CDD0;
 
-    --brand-light: #59B2FF;
-    --brand-mid: #3487CF;
-    --brand-dark: #1D6FB6;
+    --brand-light: #ffa600;
+    --brand-mid: #be7c01;
+    --brand-dark: #6e3400;
 
     --shape-body: #212427;
     --shape-button: #2D3136;
@@ -45,5 +45,4 @@ label {
 p {
     font-family: var(--font-family);
     color: var(--text-color-secondary);
-    padding-bottom: 1rem;
 }

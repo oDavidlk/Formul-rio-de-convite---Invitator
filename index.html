@@ -192,6 +192,65 @@
                                 <label for="outro"><img src="Assets/Imagens/imagem12.jpg" alt="">outro</label>
                             </div>
                         </div>
+                        <div class="selection">
+                            <div class="estilo">
+                                <p>Estilo</p>
+                                <input type="checkbox" name="estylo" id="estylo">
+                                <label for="estylo" class="botao"></label>
+                            </div>
+                            <div class="upload">
+                                <div>
+                                    <p>Foto de capa</p>
+                                    <input type="file" name="backimage" id="backimage">
+                                    <label for="backimage"><img src="Assets/Icon/upload2.svg" alt="upload">Selecionar</label>
+                                </div>
+                                <span>Nenhum arquivo selecionado</span>
+                            </div>
+                        </div>
+                    </section>
+                    <section>
+                        <div class="h1">
+                            <img src="Assets/Icon/contact.svg" alt="contato">
+                            <h2>Dados para contato</h2>
+                        </div>
+                        <div class="name">
+                            <p>Nome</p>
+                            <input type="text" id="name" placeholder="Nome completo" required>
+                            <label for="name"></label>
+                            <div class="error"><img src="Assets/Icon/circle-alert1.svg" alt="perigo"><span>Campo obrigatório</span></div>
+                        </div>
+                        <div class="fields">
+                            <div>
+                                <p>E-mail</p>
+                                <input type="email" name="email" id="email" placeholder="exemplo@email.com">
+                            </div>
+                            <div>
+                                <p>Telefone</p>
+                                <input type="tel" name="tel" id="tel" placeholder="(99) 99999-9999 ">
+                            </div>
+                        </div>
+                        <div class="termos">
+                            <div>
+                                <input type="checkbox" name="read" id="read">
+                                
+                                <label for="read"> Li e concordo com os <a href="">Termos e Condições</a> e com a <a href="">Política de Privacidade</a></label>
+                            </div>
+                            <div>
+                                <input type="checkbox" name="message-email" id="message-email">
+                                
+                                <label for="message-email">Aceito receber atualizações e promoções por e-mail</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" name="sms" id="sms">
+                                <label for="sms">Aceito receber atualizações e promoções por SMS</label>
+                            </div>
+                        </div>
+                        <div class="convite">
+                            <div class="gerar">
+                                <img src="Assets/Icon/ticket.svg" alt="ticket">
+                                <p>Gerar convite</p>
+                            </div>
+                        </div>
                     </section>
                 </fieldset>
             </form>

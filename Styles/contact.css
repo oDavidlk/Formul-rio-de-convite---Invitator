@@ -1,0 +1,116 @@
+.h1 {
+    display: flex;
+    align-items: center;
+    font: var(--text-md);
+    color: var(--text-color-primary);
+    gap: 12px;
+    padding-block: 50px 26px ;
+    img {
+        width: 24px;
+        height: 24px;
+        
+    }
+}
+.name {
+    input {
+    appearance: none;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 2px solid transparent;
+    outline: 1px solid var(--input-stroke);
+    padding: 0.8125rem 1rem;
+    font: var(--font-family);
+    background-color: var(--input-base);
+    }
+}
+.name > input {
+    &:invalid {
+        border: 0.125rem solid var(--danger);
+    }
+}
+.error {
+    display: flex;
+    align-items: center;
+    padding-top: 8px;
+    gap: 8px;
+    span {
+        color: var(--danger);
+        font: var(--text);
+    }
+}
+.fields {
+    display: flex;
+    gap: 1rem;
+    padding-bottom: 48px;
+    div {
+        width: 310px;
+        padding-top: 1rem;
+    }
+    input {
+    appearance: none;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 2px solid transparent;
+    outline: 1px solid var(--input-stroke);
+    padding: 0.8125rem 1rem;
+    font: var(--font-family);
+    background-color: var(--input-base);
+    }
+}
+
+.termos {
+    display: grid;
+    align-items: center;
+    gap: 4px;
+    
+    input {
+        appearance: none;
+    }
+    a {
+        color: orange;
+    }
+
+}
+.termos input + label::before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    background-color: var(--input-base);
+    border-radius: 0.4rem;
+    display: inline-block;
+    border: 1px solid var(--input-stroke);
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.termos input:checked + label:before {
+background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M13.6868 3.64645C13.8821 3.84171 13.8821 4.15829 13.6868 4.35355L6.35351 11.6869C6.15825 11.8821 5.84167 11.8821 5.64641 11.6869L2.31307 8.35355C2.11781 8.15829 2.11781 7.84171 2.31307 7.64645C2.50833 7.45118 2.82492 7.45118 3.02018 7.64645L5.99996 10.6262L12.9797 3.64645C13.175 3.45118 13.4916 3.45118 13.6868 3.64645Z' fill='%23F9F9F9'/%3E%3C/svg%3E%0A");
+background-position: center;
+border-color: orange;
+}
+.espaco {
+    padding-bottom: 4px;
+}
+.convite {
+    padding-block: 4rem;
+    display: flex;
+    justify-content: flex-end;
+    
+}
+.gerar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background-color: orange;
+    border-radius: 0.5rem;
+    padding-inline: 20px;
+    padding-block: 14px;
+   
+    img {
+        height: 20px;
+        width: 20px;
+    }
+    p {
+        color: var(--text-color-primary);
+    }
+}

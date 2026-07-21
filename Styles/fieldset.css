@@ -2,7 +2,7 @@ fieldset {
     border: none;
 }
 
-input {
+.about-event input {
     appearance: none;
     width: 100%;
     border-radius: 0.5rem;
@@ -40,7 +40,7 @@ label {
     border: 1px solid var(--input-stroke);
     border-radius: 0.5rem;
     height: 48px;
-    width: 272px;
+    width: 300px;
     padding-inline: 4px;
     justify-content: space-around;
     cursor: pointer;
@@ -83,8 +83,10 @@ label {
     fill: var(--brand-light);
 }
 .input-inner { 
-    width: 100%;
+    width: 300px;
 }
 .localidade {
 display: flex;
+justify-content: space-between;
+padding-block: 1rem;
 }
