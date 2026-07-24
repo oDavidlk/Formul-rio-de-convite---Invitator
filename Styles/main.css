@@ -5,6 +5,7 @@ main {
 main > h1 {
     font: var(--text-lg);
     color: var(--text-color-primary);
+    padding-top: 80px;
 }
 
 main .about-event > .titulo {

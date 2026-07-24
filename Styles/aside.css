@@ -17,3 +17,7 @@ aside {
     overflow: hidden;
     height: 100vh;
 }
+
+.aside-container {
+    padding-top: 12px;
+}
