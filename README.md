@@ -32,11 +32,11 @@ Durante o desenvolvimento deste projeto foram aplicados conceitos como:
 ## 📸 Preview
 
 <p align="center">
-<img width="460" height="400" src="src/Assets/to_readme/invitator.png">
+<img width="100%" height="100%" src="./Assets/to_readme/invitator.png">
 </p>
 
 <p align="center">
-<img width="460" height="400" src="src/Assets/to_readme/invitator2.png">
+<img width="100%" height="100%" src="./Assets/to_readme/invitator2.png">
 </p>
 
 
